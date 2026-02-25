@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #F8FAFC;
+  --foreground: #1E293B;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl p-6 shadow-card border border-slate-100
+           transition-all duration-300 ease-out;
+  }
+  
+  .card:hover {
+    @apply shadow-card-hover -translate-y-1;
+  }
+  
+  .sector-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+}
